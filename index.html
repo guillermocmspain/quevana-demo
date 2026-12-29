@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#14201b">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Quevana · La quesería vegana de Vallelado</title>
+  <link rel="icon" href="assets/quevana.png">
+  <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/original.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="estilo.css?v=b77c554b7b7f">
+  <script>document.documentElement.classList.add('presentacion')</script>
+  <script src="portada.js?v=bef86523f4e7" defer></script>
+</head>
+<body>
+  <svg class="simbolos" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="flecha" viewBox="0 0 96 76"><path d="M1 30H62L38 8L52 0L95 34V42L52 76L38 68L62 46H1Z"/></symbol>
+      <symbol id="externo" viewBox="0 0 24 24"><path d="M3 21 21 3M5 3h16v16" stroke="currentColor" fill="none" stroke-width="2.5"/></symbol>
+    </defs>
+  </svg>
+  <div id="inicio" class="inicio" aria-hidden="true">
+    <div class="tinta trama"></div>
+    <div class="avance"><span>Cargando</span><span class="marca" aria-hidden="true"></span><span id="porcentaje">0%</span></div>
+  </div>
+  <main id="escaparate" role="main" aria-label="Quesos de anacardos de Quevana">
+    <h1 class="oculto">De la leche, pero sin leche.</h1>
+    <section class="visor" aria-label="Variedades de Quevana" aria-roledescription="carrusel">
+      <div class="plano campo" aria-hidden="true"></div>
+      <div class="plano fotografia" aria-hidden="true">
+        <div class="fotos">
+          <img src="assets/original.webp" fetchpriority="high" class="producto activo" alt="">
+          <img src="assets/ahumado.webp" class="producto" alt="">
+          <img src="assets/pimenton.webp" class="producto" alt="">
+          <img src="assets/provenzales.webp" class="producto" alt="">
+        </div>
+      </div>
+      <div class="plano lateral trama" aria-hidden="true"></div>
+      <template id="titular">
+        <div class="titular">
+          <div class="linea"><div>DE LA LECHE,</div></div>
+          <div class="linea"><div>PERO SIN LECHE.</div></div>
+        </div>
+      </template>
+      <div class="ficha">
+        <div class="informacion" id="informacion">
+          <div class="tipo">Semicurado de anacardos</div>
+          <h2>Original</h2>
+          <p>Suave y cremoso. Anacardos ecológicos, sal y fermentos, con el tiempo justo de maduración.</p>
+        </div>
+        <a class="enlace" href="https://quevana.es/producto/semicurado-de-anacardos-original/">
+          Ver en tienda <svg aria-hidden="true"><use href="#externo"/></svg>
+        </a>
+      </div>
+      <div class="cuenta">
+        <span class="numeros" aria-hidden="true"><b id="actual">01</b><i>/</i>04</span>
+        <div class="tiempo" aria-hidden="true"><span></span></div>
+        <button id="pausa" aria-label="Pausar carrusel"><svg aria-hidden="true" viewBox="0 0 16 16"><path class="parar" d="M3 1h3v14H3zm7 0h3v14h-3z"/><path class="play" d="M3 1v14l12-7z"/></svg></button>
+      </div>
+      <div class="controles">
+        <button id="anterior" aria-label="Queso anterior"><svg aria-hidden="true" viewBox="0 0 96 76"><use href="#flecha"/></svg></button>
+        <button id="siguiente" aria-label="Siguiente queso"><svg aria-hidden="true" viewBox="0 0 96 76"><use href="#flecha"/></svg></button>
+      </div>
+      <div class="sello" aria-hidden="true">
+        <svg viewBox="0 0 190 190">
+          <defs><path id="vuelta" d="M95 95m-72 0a72 72 0 1 1 144 0a72 72 0 1 1 -144 0"/></defs>
+          <text textLength="450"><textPath href="#vuelta" textLength="450">100 % VEGETAL  ·  VALLELADO  ·  SEGOVIA  ·  </textPath></text>
+          <g class="fruto" transform="rotate(-18 95 95)">
+            <path fill="currentColor" d="M132 90c1 24-19 49-46 51-16 1-28-8-26-20 1-9 10-13 18-14 8-1 13-6 13-13 0-5-7-10-10-17-6-15 2-27 17-28 17-2 34 15 34 41Z"/>
+            <path fill="none" stroke="var(--tono)" stroke-linecap="round" stroke-width="4" d="M102 57c13 3 21 15 21 32m-54 32c2-7 11-5 19-9 8-4 11-13 10-20"/>
+          </g>
+        </svg>
+      </div>
+      <div class="oculto" id="anuncio" role="status" aria-atomic="true"></div>
+    </section>
+    <header class="barra">
+      <a class="nombre" href="" aria-label="Quevana, volver al inicio"><span class="marca"></span></a>
+      <button class="abrir" aria-expanded="false" aria-label="Abrir menú" aria-controls="menu"><span></span><span></span></button>
+      <a class="origen" href="https://quevana.es/sobre-nosotros/">La quesería <svg aria-hidden="true"><use href="#externo"/></svg></a>
+    </header>
+    <dialog id="menu" aria-label="Menú de Quevana">
+      <div class="cabeza">
+        <span class="marca" aria-hidden="true"></span>
+        <button type="button" aria-label="Cerrar menú" autofocus></button>
+        <span class="vertical" aria-hidden="true">Quevana</span>
+      </div>
+      <div class="menu-interior">
+        <div class="menu-cabecera" aria-hidden="true">Menú</div>
+        <div class="menu-cuerpo">
+          <nav aria-label="Navegación">
+            <a href="https://quevana.es/tienda/" style="--i:0"><span class="menu-opcion"><span class="menu-indice" aria-hidden="true">01</span><span class="menu-texto">Tienda</span><svg aria-hidden="true" viewBox="0 0 96 76"><use href="#flecha"/></svg></span></a>
+            <a href="https://quevana.es/sobre-nosotros/" style="--i:1"><span class="menu-opcion"><span class="menu-indice" aria-hidden="true">02</span><span class="menu-texto">La quesería</span><svg aria-hidden="true" viewBox="0 0 96 76"><use href="#flecha"/></svg></span></a>
+            <a href="https://quevana.es/puntos-de-venta/" style="--i:2"><span class="menu-opcion"><span class="menu-indice" aria-hidden="true">03</span><span class="menu-texto">Dónde comprar</span><svg aria-hidden="true" viewBox="0 0 96 76"><use href="#flecha"/></svg></span></a>
+            <a href="https://quevana.es/contacto/" style="--i:3"><span class="menu-opcion"><span class="menu-indice" aria-hidden="true">04</span><span class="menu-texto">Contacto</span><svg aria-hidden="true" viewBox="0 0 96 76"><use href="#flecha"/></svg></span></a>
+          </nav>
+          <div class="menu-foto" aria-hidden="true">
+            <div class="recorte">
+              <img src="assets/menu-tienda.webp" alt="" fetchpriority="low" decoding="async">
+              <img src="assets/menu-obrador.webp" alt="" fetchpriority="low" decoding="async">
+              <img src="assets/menu-venta.webp" alt="" fetchpriority="low" decoding="async">
+              <img src="assets/menu-equipo.webp" alt="" fetchpriority="low" decoding="async">
+            </div>
+            <div class="sello" aria-hidden="true">
+        <svg viewBox="0 0 190 190">
+          <defs><path id="sello-menu" d="M95 95m-72 0a72 72 0 1 1 144 0a72 72 0 1 1 -144 0"/></defs>
+          <text textLength="450"><textPath href="#sello-menu" textLength="450">100 % VEGETAL  ·  VALLELADO  ·  SEGOVIA  ·  </textPath></text>
+          <g class="fruto" transform="rotate(-18 95 95)">
+            <path fill="currentColor" d="M132 90c1 24-19 49-46 51-16 1-28-8-26-20 1-9 10-13 18-14 8-1 13-6 13-13 0-5-7-10-10-17-6-15 2-27 17-28 17-2 34 15 34 41Z"/>
+            <path fill="none" stroke="var(--tono)" stroke-linecap="round" stroke-width="4" d="M102 57c13 3 21 15 21 32m-54 32c2-7 11-5 19-9 8-4 11-13 10-20"/>
+          </g>
+        </svg>
+      </div>
+          </div>
+        </div>
+        <p class="menu-pie">Vallelado, Segovia <span aria-hidden="true"><b id="indice-menu">01</b> / 04</span></p>
+      </div>
+    </dialog>
+  </main>
+  <noscript><a class="alternativa" href="https://quevana.es/tienda/">Quevana · Ver todos los quesos</a></noscript>
+</body>
+</html>
